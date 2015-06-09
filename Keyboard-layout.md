@@ -15,7 +15,7 @@ Each key is a block, different type of keys has different size, including _lette
 -
 ###Letter Keys
 
--width: 40 px
--height: 40 px
--font size: 24 px
--background image: none
+- width: 40 px
+- height: 40 px
+- font size: 24 px
+- background image: none
