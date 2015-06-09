@@ -15,6 +15,12 @@ Each key is a block, different type of keys has different size, including _lette
 -
 ###Letter Keys
 
-- padding: 8 px;
+- padding: 8 ;
 - font size: 24 px
 - background image: none
+
+
+#Layout Issue
+
+Cannot align block with different font size, even if they have the same height.
+Using "_vertical-align: top_" property has solved that problem, but I don't know why this works.
