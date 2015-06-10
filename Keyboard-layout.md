@@ -22,5 +22,8 @@ Each key is a block, different type of keys has different size, including _lette
 
 #Layout Issue
 
+##Vertical Alignment
+
 Cannot align block with different font size, even if they have the same height.
 Using "_vertical-align: top_" property on the larger-font-blocks has solved that problem, but I don't know why this works.
+Another way to solve this is set the _position_ property of the container key-container div to relative, and set the key element's(p or span or div or anything) _position_ property to absolute, this actually make sense to me.
