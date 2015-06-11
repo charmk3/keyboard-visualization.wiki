@@ -20,7 +20,7 @@ Each key is a block, different type of keys has different size, including _lette
 - background image: none
 
 
-#Layout Issue
+#Layout Problem
 
 ##Vertical Alignment
 
