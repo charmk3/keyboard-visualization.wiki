@@ -14,11 +14,11 @@ In each function, identify the key first, and then call _highLight_ function in 
 
 ### Identify function
 
- 1 accept _event_ object as argument
- 1 compare the _event.which_ with unicode, find out which character is the code stand for
- 1 save the character name in a string(_charName_) 
- 1 use the string as an _id_ property, to get the element object that has that id
- 1 save the object in a variable(_key_) and return _key_
+1accept _event_ object as argument
+1compare the _event.which_ with unicode, find out which character is the code stand for
+1save the character name in a string(_charName_) 
+1use the string as an _id_ property, to get the element object that has that id
+1save the object in a variable(_key_) and return _key_
 
 ### highLight function
 
