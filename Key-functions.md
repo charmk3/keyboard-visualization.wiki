@@ -1,6 +1,6 @@
 This page is to remember the thoughts of building key-functions of _Keyboad Visualization_
 
-# Main Logic
+## Main Logic
 
 Bind one funtion(_pressed_) to onkeydown event, and another(_unpressed_) to onkeyup event. 
 
@@ -8,27 +8,27 @@ In each function, identify the key first, and then call _highLight_ function in 
 
 ## Main Functions
 
-- a function to high-light keys(aka. highLight function)
-- another function to give keys default looks(aka. normalize function)
-- a function to identify the key, and call the highLight function or normalize function with key object.(aka identify function)
+- a function to high-light keys(aka. _highLight_ function)
+- another function to give keys default looks(aka. _normalize_ function)
+- a function to identify the key.(aka _identify_ function)
 
 ### Identify function
 
-1 accept _event_ as argument
+1 accept _event_ object as argument
 1 compare the _event.which_ with unicode, find out which character is the code stand for
-1 save the character_name in a string 
+1 save the character name in a string(_charName_) 
 1 use the string as an _id_ property, to get the element object that has that id
-1 return the object
+1 save the object in a variable(_key_) and return _key_
 
 ### highLight function
 
 1 accept an _object_ as argument
-1 save _className_ property in a variable(_classes_)
+1 save _object.className_ property in a variable(_classes_)
 1 covert _classes_ string to an array(using _split_ method)
-1 find the index of "high-light" in the array and save the index nunber in the variable _index_(using _indexOf method)
+1 find the index of "high-light" in the array and save the index number in the variable _index_(using _indexOf_ method)
 1 if _index_ is -1, add "high-light" to the _classes_ array(using _push_ method)
 1 covert the _classes_ array to string(using _join_ method)
-1 set the _className_ property with the value of _classes_
+1 set the _object.className_ property with the value of _classes_
 
 ### nomarlize function
 
