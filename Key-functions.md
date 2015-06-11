@@ -2,7 +2,7 @@ This page is to remember the thoughts of building key-functions of _Keyboad Visu
 
 ## Main Logic
 
-Bind one funtion(_pressed_) to onkeydown event, and another(_unpressed_) to onkeyup event. 
+Bind one funtion(_press_) to onkeydown event, and another(_unpress_) to onkeyup event. 
 
 In each function, identify the key first, and then call _highLight_ function in _pressed_, call _normalize_ function in _unpressed_.
 
