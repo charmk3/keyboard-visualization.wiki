@@ -22,20 +22,20 @@ In each function, identify the key first, and then call _highLight_ function in 
 
 ### highLight function
 
- 1 accept an _object_ as argument
- 1 save _object.className_ property in a variable(_classes_)
- 1 covert _classes_ string to an array(using _split_ method)
- 1 find the index of "high-light" in the array and save the index number in the variable _index_(using _indexOf_ method)
- 1 if _index_ is -1, add "high-light" to the _classes_ array(using _push_ method)
- 1 covert the _classes_ array to string(using _join_ method)
- 1 set the _object.className_ property with the value of _classes_
+1. accept an _object_ as argument
+1. save _object.className_ property in a variable(_classes_)
+1. covert _classes_ string to an array(using _split_ method)
+1. find the index of "high-light" in the array and save the index number in the variable _index_(using _indexOf_ method)
+1. if _index_ is -1, add "high-light" to the _classes_ array(using _push_ method)
+1. covert the _classes_ array to string(using _join_ method)
+1. set the _object.className_ property with the value of _classes_
 
 ### nomarlize function
 
- 1 accept an _object_ as argument
- 1 save _className_ property in a variable(_classes_)
- 1 covert _classes_ string to an array(using _split_ method)
- 1 find the index of "high-light" in the array and save the index nunber in the variable _index_(using _indexOf method)
- 1 if _index_ is not -1, then delete the item from the array(using _delete_ method)
- 1 covert the _classes_ array to string(using _join_ method)
- 1 set the _className_ property with the value of _classes_
+1. accept an _object_ as argument
+1. save _className_ property in a variable(_classes_)
+1. covert _classes_ string to an array(using _split_ method)
+1. find the index of "high-light" in the array and save the index nunber in the variable _index_(using _indexOf method)
+1. if _index_ is not -1, then delete the item from the array(using _delete_ method)
+1. covert the _classes_ array to string(using _join_ method)
+1. set the _className_ property with the value of _classes_
