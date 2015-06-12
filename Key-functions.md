@@ -39,3 +39,8 @@ In each function, identify the key first, and then call _highLight_ function in 
 1. if _index_ is not -1, then delete the item from the array(using _delete_ method)
 1. covert the _classes_ array to string(using _join_ method)
 1. set the _className_ property with the value of _classes_
+
+
+## KeyCode Problems
+
+The _event.which || event.keyCode_ property returns code different from _unicode_, as it returns 188 for _comma key_, I have to(learn it from google) create a object which has the returned values of _keyCode_ as keys, and the _unicode_ as values, and use the _keyCode_ to access the value.
