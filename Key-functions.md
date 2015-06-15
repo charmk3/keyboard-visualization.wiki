@@ -15,7 +15,7 @@ In each function, identify the key first, and then call _highLight_ function in 
 ### Identify function
 
 0. accept _event_ object as argument
-0. compare the _event.which_ with unicode, find out which character is the code stand for
+0. compare the _event.which_ with unicode, find out which character is the code stand for(For characters, use _fromCharCode_ function to get the key's name. For comma|brackets|quote etc., use a mapping object to store the key's ascii code, then use_fromCharCode_ function to get the key's name. For function keys, use a mapping object to store the key's name)
 0. save the character name in a string(_charName_) 
 0. use the string as an _id_ property, to get the element object that has that id
 0. save the object in a variable(_key_) and return _key_
@@ -36,7 +36,7 @@ In each function, identify the key first, and then call _highLight_ function in 
 1. save _className_ property in a variable(_classes_)
 1. covert _classes_ string to an array(using _split_ method)
 1. find the index of "high-light" in the array and save the index nunber in the variable _index_(using _indexOf method)
-1. if _index_ is not -1, then delete the item from the array(using _delete_ method)
+1. if _index_ is not -1, then delete the item from the array(using _splice_ method)
 1. covert the _classes_ array to string(using _join_ method)
 1. set the _className_ property with the value of _classes_
 
