@@ -13,12 +13,6 @@ This keyboard has 61 keys total, includes number _0_ to _9_, letter _a_ to _z_, 
 Each key is a block, different type of keys has different size, including _letters_, _numbers_, _signs_, _functions_, and function keys has many different size, such like _enter_, _backspace_ etc.
 
 -
-###Letter Keys
-
-- padding: 8 ;
-- font size: 24 px
-- background image: none
-
 
 #Layout Problem
 
