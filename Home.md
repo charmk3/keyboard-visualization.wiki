@@ -5,3 +5,5 @@ This project is about visualize a keyboard using javascript, it will response to
 At first it may not have multiple-key support.
 
 [[Keyboard layout]]
+
+[[Key Functions]]
