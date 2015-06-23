@@ -7,3 +7,5 @@ Already done the high-light part of the keyboard, I'll try some animate next, an
 [[Keyboard Layout]]
 
 [[Functions]]
+
+[[Animation]]
