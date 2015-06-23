@@ -26,4 +26,4 @@ Using "_vertical-align: top_" property on the larger-font-blocks has solved that
 
 One way to do this is set the container div's _position_ property to _relative_, and then set the inner div's _position_ property to _absolute_, then set the _margin_ property to _auto_, and set _top, left, bottom, right_ property to _0px_.
 
-The explain of this method is that _margin: auto_ is only work for the horizontal, _margin-top_ and _margin-bottom_ is set to 0 by setting _margin: auto_ in the normal flow, but set the _position_ to _absolute_ will move the div out of the flow, then set the _top, left, bottom, right_ to _0px_ will fill up the container with inner div, and then _margin: auto_ will work both horizontal and vartical.
+The explain of this method is that _margin: auto_ is only work for the horizontal, _margin-top_ and _margin-bottom_ is set to 0 by setting _margin: auto_ in the normal flow, but set the _position_ to _absolute_ will move the div out of the flow, then set the _top, left, bottom, right_ to _0px_ will fill up the container with inner div, and then _margin: auto_ will work both horizontal and vartical, it's just a thought although, not sure about it.
